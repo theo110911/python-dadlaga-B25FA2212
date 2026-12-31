@@ -24,17 +24,44 @@ AI ашигласан: Claude ашиглаж Git татах явцад гарс�
 
 AI ашигласан: Git push sign-in, .gitignore үүсгэхэд тусламж авсан
 
-
 ---
 
 2026/12/29
 
 Зарцуулсан цаг: 2 цаг орчим
 
-Хийсэн зүйл: Intro to programming эхлүүлж arithmetic and variables-ийг дуусгаж бас Functions хэсэгийн tutorial-ийг хийсэн
+Хийсэн зүйл: Intro to programming эхлүүлж, Arithmetic and variables-ийг дуусгаж бас Functions хэсэгийн tutorial-ийг хийсэн
 
 Гацсан зүйл: Exercise хэсгийн power question дээр гацсан
 
 Яаж шийдсэн: Hint хэсгийг ашигласан
 
 AI ашигласан: Claude-аас сертификатын талаар асуусан
+
+---
+
+2026/12/30
+
+Зарцуулсан цаг: 1:30 цаг 
+
+Хийсэн зүйл: Data types дуусгаад, Conditions and Conditional statement exercise хэсгийн тал хүртэл
+
+Гацсан зүйл: Exercise хэсгийн power question дээр гацсан
+
+Яаж шийдсэн: Hint хэсгийг бас Grok ашигласан
+
+AI ашигласан: Grok AI ашиглаж step by step guidance авсан
+
+---
+
+2026/12/31-2026/01/01(Midnight)
+
+Зарцуулсан цаг: 4-5 цаг 
+
+Хийсэн зүйл: Conditions and Conditional statement exercise, Intro to lists дуусгаж. Intro to programming certificate авсан
+
+Гацсан зүйл: Exercise хэсгийн power question-үүд дээр гацсан
+
+Яаж шийдсэн: Hint хэсгийг бас grok ашигласан
+
+AI ашигласан: Grok AI ашиглаж step by step guidance авсан
