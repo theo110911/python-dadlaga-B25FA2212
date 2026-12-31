@@ -14,3 +14,4 @@
 ## Холбоосууд
 - [Kaggle профайл](https://www.kaggle.com/sonormaa112)
 - [Өдрийн тэмдэглэл](journal.md)
+- [Intro to Programming сертификат](https://www.kaggle.com/learn/certification/sonormaa112/intro-to-programming)
