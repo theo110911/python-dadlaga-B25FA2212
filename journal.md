@@ -87,3 +87,17 @@ AI ашигласан: Grok AI ашиглаж step by step guidance авсан
 Яаж шийдсэн: 
 
 AI ашигласан: Boolean and Condition Claude ашиглаж summarize хийлгүүлсэн
+
+---
+
+2027/01/02
+
+Зарцуулсан цаг: 30 минут 
+
+Хийсэн зүйл: Booleans and Conditions exercise  
+
+Гацсан зүйл: Power question
+
+Яаж шийдсэн: Gemini ашигласан
+
+AI ашигласан: Step by step explanation авсан
